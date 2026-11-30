@@ -7021,3 +7021,58 @@ h2 em {
     height: 100%;
   }
 }
+
+/* ---------- Hero visual: clinic photo across the top, two tiles beneath ---------- */
+
+.hx-bento {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1.55fr) minmax(0, 1fr);
+}
+
+.hx-tile-photo {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  min-height: 300px;
+  border-radius: 90px 28px 28px 28px;
+}
+
+.hx-tile-photo .hx-photo {
+  object-position: 55% 60%;
+}
+
+.hx-tile-model {
+  display: block;
+  min-height: 170px;
+  background: linear-gradient(180deg, #e3effa 0%, #f3f8fd 100%);
+}
+
+.hx-tile-model .hx-photo {
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+@media (max-width: 640px) {
+  .hx-bento {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .hx-bento .hx-tile-model {
+    display: none;
+  }
+
+  .hx-tile-photo {
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+    border-radius: 56px 24px 24px 24px;
+  }
+
+  .hx-tile-photo .hx-photo {
+    object-position: 55% 60%;
+  }
+}
+
+/* hero third tile: TMS room photo */
+.hx-tile-model .hx-photo {
+  object-position: 45% 45%;
+}

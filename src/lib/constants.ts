@@ -10,6 +10,7 @@ import insTricare from "../../public/images/insurance/tricare.svg";
 import insUnited from "../../public/images/insurance/united.svg";
 import heroImg from "../../public/images/hero-portrait.webp";
 import heroWideImg from "../../public/images/hero.webp";
+import tmsRoomImg from "../../public/images/tms-room.webp";
 import receptionImg from "../../public/images/reception.webp";
 import tmsImg from "../../public/images/tms-1.webp";
 import tmsSessionImg from "../../public/images/tms-session.webp";
@@ -40,6 +41,7 @@ export const IMAGES = {
   hero: heroImg,
   heroWide: heroWideImg,
   reception: receptionImg,
+  tmsRoom: tmsRoomImg,
   tms: tmsImg,
   /** Photo supplied by the client (not from mcleanntc.com). */
   tmsSession: tmsSessionImg,
@@ -77,8 +79,8 @@ export const CALENDAR_IFRAME_ID = "EIulLw9wYcx5o030cWer_1795536491941";
  * TODO before launch: replace with the Twilio tracking number.
  * The clinic's own line is used as a placeholder.
  */
-export const PHONE_NUMBER = "(571) 378-1398";
-export const PHONE_HREF = "tel:+15713781398";
+export const PHONE_NUMBER = "(571) 743-7685";
+export const PHONE_HREF = "tel:+15717437685";
 
 export const ADDRESS_LINES = [
   "6849 Old Dominion Drive, Suite 315",
@@ -177,11 +179,12 @@ export const SERVICES = [
     badge: "FDA-cleared",
     eyebrow: "No medication · No anesthesia",
     description:
-      "A magnetic coil rests against your head and sends gentle pulses to the part of the brain that helps control mood. You sit in a chair, fully awake, and nothing enters your body. We treat with the MagVenture TMS system.",
+      "A magnetic coil rests against your head and sends gentle pulses to the part of the brain that helps control mood. You sit in a chair, fully awake, and nothing enters your body. We treat with the MagVenture TMS system. An accelerated TMS protocol is also available.",
     points: [
       "FDA-cleared for major depression, including depression with anxiety",
       "No anesthesia and no sedation",
       "Sessions fit into a normal day, and we are open 7 days a week",
+      "An accelerated TMS protocol is also available for a shorter course",
       "Covered by most plans when criteria are met, including Medicare and Virginia Medicaid",
     ],
     facts: [
@@ -201,7 +204,7 @@ export const SERVICES = [
     badge: "FDA-approved",
     eyebrow: "A nasal spray taken in our clinic",
     description:
-      "Spravato is a nasal spray you take yourself in our clinic while our team looks after you. It is never sent home with you. You rest with us for at least two hours afterward, then someone drives you home.",
+      "Spravato is a nasal spray you take yourself in our clinic while our team looks after you. It is never sent home with you. You rest with us for at least two hours afterward. You can’t drive after treatment, so you will need to arrange your own ride home.",
     points: [
       "FDA-approved for treatment-resistant depression",
       "Given in our certified clinic, with our clinical team watching over you",
@@ -272,7 +275,7 @@ export const GLANCE_ROWS = [
   {
     name: "TMS",
     how: "Magnetic pulses from a coil on the head",
-    time: "About 19 minutes",
+    time: "About 19 minutes. Accelerated protocol also available",
     status: "FDA-cleared",
     cost: "Usually covered by insurance",
   },
@@ -463,11 +466,11 @@ export const FAQS = [
   },
   {
     q: "What does TMS feel like?",
-    a: "You sit in a chair, awake the whole time. Most people feel a tapping on the scalp during the pulses. There is no anesthesia. A standard session takes about 19 minutes.",
+    a: "You sit in a chair, awake the whole time. Most people feel a tapping on the scalp during the pulses. There is no anesthesia. A standard session takes about 19 minutes, and a standard course is about 36 sessions. An accelerated TMS protocol is also available; ask us about it at your consultation.",
   },
   {
     q: "Can I drive myself home?",
-    a: "After Spravato or ketamine, no. Please arrange for someone to take you home. With Spravato you also stay with us for at least two hours after your dose so our team can look after you.",
+    a: "After Spravato or ketamine, no. You will need to arrange your own ride home, such as a family member, a friend or a ride service. With Spravato you also stay with us for at least two hours after your dose so our team can look after you.",
   },
   {
     q: "What is the difference between Spravato and ketamine?",

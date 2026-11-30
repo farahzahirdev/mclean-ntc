@@ -13,8 +13,8 @@ import {
   BOOK_HREF,
   HERO_CHIPS,
   IMAGES,
+  SERVICES_SECTION_ID,
   SITE_SHORT,
-  TEAM,
   TRUST_ITEMS,
 } from "@/lib/constants";
 
@@ -27,47 +27,27 @@ const ICONS = {
   check: CheckIcon,
 } as const;
 
-const PHOTO_ALT = "A woman smiling, seated in an armchair in a bright room.";
-
-function Photo() {
+function ClinicPhotoTile() {
   return (
-    <Image
-      quality={100}
-      src={IMAGES.hero}
-      alt={PHOTO_ALT}
-      fill
-      priority
-      sizes="(max-width: 960px) 100vw, 720px"
-      placeholder="blur"
-      className="hx-photo"
-    />
-  );
-}
-
-function Avatars() {
-  return (
-    <span className="hx-avatars" aria-hidden="true">
-      {TEAM.slice(0, 4).map((person) => (
-        <span key={person.name}>
-          <Image src={person.image} alt="" fill sizes="120px" quality={95} />
-        </span>
-      ))}
-    </span>
-  );
-}
-
-function PhotoTile({ className = "" }: { className?: string }) {
-  return (
-    <div className={`hx-tile hx-tile-photo ${className}`.trim()}>
-      <Photo />
-      <span className="hx-tile-tag">Accepting new patients</span>
+    <div className="hx-tile hx-tile-photo">
+      <Image
+        quality={100}
+        src={IMAGES.reception}
+        alt="The waiting area at McLean NTC."
+        fill
+        priority
+        sizes="(max-width: 960px) 100vw, 720px"
+        placeholder="blur"
+        className="hx-photo"
+      />
+      <span className="hx-tile-tag">Our McLean clinic</span>
     </div>
   );
 }
 
-function BookTile({ className = "" }: { className?: string }) {
+function BookTile() {
   return (
-    <a href={BOOK_HREF} className={`hx-tile hx-tile-book ${className}`.trim()}>
+    <a href={BOOK_HREF} className="hx-tile hx-tile-book">
       <span className="hx-tile-kicker">Free consultation</span>
       <strong>No obligation to start treatment.</strong>
       <span className="hx-tile-arrow">
@@ -77,32 +57,20 @@ function BookTile({ className = "" }: { className?: string }) {
   );
 }
 
-function ClinicTile({ className = "", tag = true }: { className?: string; tag?: boolean }) {
+function TreatmentTile() {
   return (
-    <div className={`hx-tile hx-tile-clinic ${className}`.trim()}>
+    <a href={`#${SERVICES_SECTION_ID}`} className="hx-tile hx-tile-model">
       <Image
-        src={IMAGES.reception}
-        alt="The waiting area at McLean NTC."
+        src={IMAGES.tmsRoom}
+        alt="A TMS treatment room with a reclining chair and the TMS system."
         fill
-        sizes="(max-width: 960px) 100vw, 640px"
+        sizes="(max-width: 960px) 50vw, 360px"
         quality={95}
         placeholder="blur"
         className="hx-photo"
       />
-      {tag ? <span className="hx-tile-tag">Our McLean clinic</span> : null}
-    </div>
-  );
-}
-
-function TeamTile() {
-  return (
-    <div className="hx-tile hx-tile-team">
-      <Avatars />
-      <span>
-        <strong>Board-certified clinicians</strong>
-        Psychiatrist-led · Georgetown training site
-      </span>
-    </div>
+      <span className="hx-tile-tag">Our TMS treatment room</span>
+    </a>
   );
 }
 
@@ -161,10 +129,9 @@ export default function Hero() {
         </div>
 
         <div className="hx-visual hx-bento">
-          <PhotoTile />
+          <ClinicPhotoTile />
           <BookTile />
-          <ClinicTile />
-          <TeamTile />
+          <TreatmentTile />
         </div>
       </div>
 

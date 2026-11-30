@@ -38,7 +38,7 @@ export const TMS_STEPS: readonly AtlasStep[] = [
   {
     step: 6,
     title: "Repetition makes the change last",
-    body: "The treatment is repeated over several weeks. With repetition, the connections in these networks grow stronger, much as practice strengthens a skill.",
+    body: "The treatment is repeated over several weeks, or over a shorter period with our accelerated protocol. With repetition, the connections in these networks grow stronger, much as practice strengthens a skill.",
   },
 ];
 
