@@ -103,8 +103,8 @@ export default function Hero() {
 
           <p className="hx-lead">
             Advanced, psychiatrist-led care for treatment-resistant depression:
-            TMS, Spravato and ketamine under one roof. It starts with a free,
-            no-obligation consultation.
+            TMS, Spravato and ketamine under one roof. It starts with a free 10-15
+            minute phone call consultation.
           </p>
 
           <ul className="hx-chips" aria-label="What to expect">

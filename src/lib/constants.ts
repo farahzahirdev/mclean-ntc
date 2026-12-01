@@ -461,6 +461,10 @@ export const FAQS = [
     a: "You don’t have to work that out alone. We offer TMS, Spravato, IV ketamine and IM ketamine in one clinic, so our clinicians can recommend what fits your history, your health and your insurance.",
   },
   {
+    q: "What ages do you treat?",
+    a: "We treat adults and teens. For TMS and ketamine, we can treat patients as young as 14. Ask us at your free consultation which options may fit you or your teen.",
+  },
+  {
     q: "Will my insurance cover it?",
     a: "We accept Medicare, Virginia Medicaid, Tricare and many commercial plans. TMS and Spravato are usually covered when your plan’s criteria are met. Ketamine is not usually covered by insurance and is $400 per treatment, self-pay. We check your plan and explain any costs before you decide.",
   },
